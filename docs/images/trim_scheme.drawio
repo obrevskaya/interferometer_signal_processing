@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="gvlCjt04y71J-f6Mlx4S">
+    <mxGraphModel dx="886" dy="604" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_KXA48i8DfsV0hEDqLek-14" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-1" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="начало" vertex="1">
+          <mxGeometry height="60" width="100" x="120" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-2" parent="1" style="strokeWidth=1;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="конец" vertex="1">
+          <mxGeometry height="60" width="100" x="330" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-15" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Проверка входных данных" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-16" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Задание параметров:&lt;br&gt;окно локального размаха, окно сглаживания,&lt;br&gt;минимальная длина устойчивого участка" vertex="1">
+          <mxGeometry height="130" width="130" x="105" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-21" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Расчёт порога выделения информативной области" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-22" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Поиск первой устойчивой зоны выше порога" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-28" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Определение максимального значения локального размаха" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-27" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Сглаживание локального размаха" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-17" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Расчёт локального размаха сигнала" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-30" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Поиск последней устойчивой зоны выше порога" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="А" vertex="1">
+          <mxGeometry height="60" width="60" x="140" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-29" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="А" vertex="1">
+          <mxGeometry height="60" width="60" x="350" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-33" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Копирование выделенного участка сигнала" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-32" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Добавление запаса по краям рабочей области" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-31" edge="1" parent="1" source="_KXA48i8DfsV0hEDqLek-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="_KXA48i8DfsV0hEDqLek-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_KXA48i8DfsV0hEDqLek-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Проверка корректности найденных границ" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="435" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
